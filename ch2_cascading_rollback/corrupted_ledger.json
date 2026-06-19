@@ -1,0 +1,54 @@
+{
+  "initial_balances": {
+    "A": 500,
+    "B": 200,
+    "C": 100,
+    "D": 50
+  },
+  "transfers": [
+    {
+      "id": 0,
+      "from": "A",
+      "to": "B",
+      "amount": 150
+    },
+    {
+      "id": 1,
+      "from": "B",
+      "to": "C",
+      "amount": 300
+    },
+    {
+      "id": 2,
+      "from": "D",
+      "to": "A",
+      "amount": 30
+    },
+    {
+      "id": 3,
+      "from": "C",
+      "to": "D",
+      "amount": 250
+    },
+    {
+      "id": 4,
+      "from": "A",
+      "to": "D",
+      "amount": 40
+    },
+    {
+      "id": 5,
+      "from": "D",
+      "to": "B",
+      "amount": 100
+    }
+  ],
+  "failed_transaction_id": 0,
+  "note": "Transaction 0 was applied optimistically along with 5 others, then failed validation afterward (insufficient-funds check ran late). The rollback engine undid it, but auditors believe downstream balances are still wrong.",
+  "ledger_reported_state_after_rollback": {
+    "A": 490,
+    "B": 0,
+    "C": 150,
+    "D": 210
+  }
+}

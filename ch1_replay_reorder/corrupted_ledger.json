@@ -1,0 +1,208 @@
+{
+  "transactions": [
+    {
+      "id": 0,
+      "type": "credit",
+      "amount": 609
+    },
+    {
+      "id": 1,
+      "type": "credit",
+      "amount": 821
+    },
+    {
+      "id": 2,
+      "type": "debit",
+      "amount": 273
+    },
+    {
+      "id": 3,
+      "type": "debit",
+      "amount": 449
+    },
+    {
+      "id": 4,
+      "type": "debit",
+      "amount": 406
+    },
+    {
+      "id": 5,
+      "type": "credit",
+      "amount": 631
+    },
+    {
+      "id": 6,
+      "type": "credit",
+      "amount": 630
+    },
+    {
+      "id": 7,
+      "type": "debit",
+      "amount": 180
+    },
+    {
+      "id": 8,
+      "type": "credit",
+      "amount": 281
+    },
+    {
+      "id": 9,
+      "type": "debit",
+      "amount": 324
+    },
+    {
+      "id": 10,
+      "type": "credit",
+      "amount": 297
+    },
+    {
+      "id": 11,
+      "type": "credit",
+      "amount": 342
+    },
+    {
+      "id": 12,
+      "type": "debit",
+      "amount": 418
+    },
+    {
+      "id": 13,
+      "type": "credit",
+      "amount": 155
+    },
+    {
+      "id": 14,
+      "type": "debit",
+      "amount": 571
+    },
+    {
+      "id": 15,
+      "type": "credit",
+      "amount": 249
+    },
+    {
+      "id": 16,
+      "type": "credit",
+      "amount": 749
+    },
+    {
+      "id": 17,
+      "type": "credit",
+      "amount": 410
+    },
+    {
+      "id": 18,
+      "type": "debit",
+      "amount": 395
+    },
+    {
+      "id": 19,
+      "type": "debit",
+      "amount": 553
+    },
+    {
+      "id": 20,
+      "type": "debit",
+      "amount": 551
+    },
+    {
+      "id": 21,
+      "type": "debit",
+      "amount": 566
+    },
+    {
+      "id": 22,
+      "type": "debit",
+      "amount": 140
+    },
+    {
+      "id": 23,
+      "type": "debit",
+      "amount": 183
+    },
+    {
+      "id": 24,
+      "type": "debit",
+      "amount": 408
+    },
+    {
+      "id": 25,
+      "type": "debit",
+      "amount": 558
+    },
+    {
+      "id": 26,
+      "type": "debit",
+      "amount": 69
+    },
+    {
+      "id": 27,
+      "type": "credit",
+      "amount": 866
+    },
+    {
+      "id": 28,
+      "type": "debit",
+      "amount": 384
+    },
+    {
+      "id": 29,
+      "type": "credit",
+      "amount": 56
+    },
+    {
+      "id": 30,
+      "type": "debit",
+      "amount": 302
+    },
+    {
+      "id": 31,
+      "type": "credit",
+      "amount": 879
+    },
+    {
+      "id": 32,
+      "type": "credit",
+      "amount": 786
+    },
+    {
+      "id": 33,
+      "type": "credit",
+      "amount": 135
+    },
+    {
+      "id": 34,
+      "type": "debit",
+      "amount": 590
+    },
+    {
+      "id": 35,
+      "type": "credit",
+      "amount": 751
+    },
+    {
+      "id": 36,
+      "type": "credit",
+      "amount": 889
+    },
+    {
+      "id": 37,
+      "type": "credit",
+      "amount": 423
+    },
+    {
+      "id": 38,
+      "type": "credit",
+      "amount": 56
+    },
+    {
+      "id": 39,
+      "type": "debit",
+      "amount": 557
+    }
+  ],
+  "checkpoint_index": 23,
+  "balance_at_checkpoint": 10165,
+  "ledger_reported_final_balance": 11955,
+  "note": "System crashed mid-replay after a checkpoint write. The ledger shows the balance after recovery replay completed, but auditors suspect it's wrong."
+}
